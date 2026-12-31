@@ -27,7 +27,7 @@
 
 ## ⚙️ Projeto em destaque
 
-### Sistema de Gerenciamento de Clínica Médica
+### Sistema de Gerenciamento de Clínica Médica - IntegraMed
 
 Eu e minha equipe criamos uma clínica fictícia, modelamos o banco do zero e botamos tudo pra funcionar na web, com **Java, Spring Boot, Thymeleaf e MySQL**. 
 Deu trabalho, mas ficou bem legal!
